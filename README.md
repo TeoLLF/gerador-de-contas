@@ -1,2 +1,2 @@
 # gerador-de-contas
-gerador de contas feito em Python, serve para oque sua imaginação mandar.
+Este é um pequeno projeto em Python que gera contas matemáticas aleatórias para praticar raciocínio lógico e operações básicas. A ideia surgiu de forma espontânea durante as férias, como uma forma simples de treinar matemática e, ao mesmo tempo, lógica de programação.
